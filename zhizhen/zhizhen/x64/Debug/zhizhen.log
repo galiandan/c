@@ -1,0 +1,4 @@
+﻿  FileName.c
+E:\c\zhizhen\FileName.c(274,5): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+E:\c\zhizhen\FileName.c(280,13): warning C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  zhizhen.vcxproj -> E:\c\zhizhen\x64\Debug\zhizhen.exe
